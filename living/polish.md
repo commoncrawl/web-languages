@@ -18,7 +18,6 @@ News:
 - https://www.polskieradio.pl/ (National Public Broadcaster)
 - https://wpolityce.pl/
 - https://dorzeczy.pl/
-- https://www.gazeta.pl/
 - https://www.polsatnews.pl/
 - https://wyborcza.pl/0,0.html
 - https://www.sport.pl/ (sports)

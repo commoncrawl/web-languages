@@ -16,7 +16,6 @@ News:
 - https://www.bbcigbo.com
 - https://www.bbc.com/igbo
 - https://ig.globalvoices.org/
-- https://uwandiigbo.org/
 - https://www.triumphtimes.com/2021/03/03/akuko-ifo-nnu-ego-na-iri/
 - https://ekwendiigbo.com/
 - https://europeantimes.news/ig/

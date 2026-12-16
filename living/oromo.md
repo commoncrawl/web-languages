@@ -11,7 +11,6 @@ News:
 - https://www.sbs.com.au/language/oromo/om
 - https://www.ena.et/web/orm
 - https://www.voaafaanoromoo.com/
-- https://www.sbs.com.au/language/oromo/om
 - https://www.fanamc.com/afaanoromoo/
 
 Culture / History:

@@ -11,7 +11,6 @@ News:
 - https://radio.mg/
 - https://www.rdb.mg/
 - https://mg.globalvoices.org/
-- https://www.rdb.mg/
 - https://www.tiatanindrazana.mg/
 
 Culture / History:

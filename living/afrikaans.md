@@ -15,10 +15,8 @@ News:
 - https://nuus.net/
 - https://diesuid-afrikaner.com/
 - https://nuusflits.com/
-- https://maroelamedia.co.za/
 - https://www.dewereldmorgen.be/
 - https://www.pretoriafm.co.za/
-- https://maroelamedia.co.za/
 - https://worcesterstandard.co.za/
 - https://af.eureporter.co/
 

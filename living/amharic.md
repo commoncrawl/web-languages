@@ -24,7 +24,6 @@ News:
 - https://www.dw.com/am-11646
 - https://haipo.co.il/am/
 - https://konsonewsmedia.com/
-- https://mereja.com/amharic-v3/
 - https://am.sewasew.com/
 
 Culture / History:

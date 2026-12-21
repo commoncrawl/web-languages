@@ -2256,8 +2256,6 @@ Additional names:
 - <https://almsaey.akhbarelyom.com>
 - <https://www.aljazeera.net>
 - <https://www.alarabiya.net>
-- <https://aawsat.com>
-- <https://www.skynewsarabia.com>
 - <https://alriyadh.com> (international and local news)
 - <https://www.al-jazirah.com/index.htm> (international and local news)
 

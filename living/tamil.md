@@ -28,7 +28,6 @@ News:
 - https://tamil.asianetnews.com/
 - https://www.paristamil.com/
 - https://tamil.oneindia.com/
-- https://www.puthiyathalaimurai.com/
 - https://mrpuyal.com/
 - https://www.chennaionline.com/tamil/
 - https://tamilminutes.com/

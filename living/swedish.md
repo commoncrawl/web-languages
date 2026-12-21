@@ -111,7 +111,6 @@ News:
 - https://www.omvarlden.se/ (A news website and magazine focusing on global development issues.)
 - https://www.fria.nu/ (An independent newspaper with a focus on grassroots perspectives, equality, and environmental issues.)
 - https://www.fiskejournalen.se/guider (Guides on fishing techniques)
-- https://illvet.se/ (Illustrated Science magazine)
 - https://varldslitteratur.se/ (Wesbite with news and information about author biographies, translated works, poems and novels)
 - https://www.dagensarena.se/essa/ (Dagens Arena publishes editorial articles on a radical, progressive basis of ideas)
 - https://dsm.nu (Swedish magazine with focus on Debate, Truth seeking media criticism)

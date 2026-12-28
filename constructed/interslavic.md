@@ -1,14 +1,18 @@
 # Web Language: Interslavic
 
 Additional names:
+- меджусловјанскы / medžuslovjansky
 - 
 
 News:
-- 
+- https://interslavic.news/
+- https://slovansky.com/
+- https://t.me/s/kolozor (Telegram channel)
 - 
 
 Culture / History:
-- 
+- https://slovjani.info/ (journal, several languages)
+- https://fabula.top/glavna_ms/ (author's site)
 - 
 
 Government:
@@ -20,14 +24,24 @@ Political Parties:
 - 
 
 Other:
-- https://interslavic-language.org (Interslavic language portal)
-- https://interslavic.fun (Learn Interslavic)
+- https://isv.wikipedia.org/
+- https://isv.miraheze.org/wiki/Sbornik:Glavna_stranica (collection of texts)
+- https://isv.fitik.me/cyrl/ (blog, Cyrillic)
+- https://isv.fitik.me/latn/ (the same blog, Latin)
+- https://interslavic.fun/articles/ (articles)
+- https://teletype.in/@flame-ice
+- https://t.me/s/MSzajedno (Telegram channel)
+- https://t.me/s/interslavicthings (Telegram channel)
+- https://t.me/s/mysljiMS (Telegram channel)
+- https://t.me/s/razumlivost (Telegram channel)
+- https://t.me/s/zapiskysm (Telegram channel)
 - https://interslavic-dictionary.com (English to Interslavic dictionary)
 - 
 
 Informative links (in English):
 - http://steen.free.fr/interslavic
-- 
+- https://interslavic.fun (Learn Interslavic)
+- https://interslavic.app (dictionary, courses, forum)
 - 
 
 Additional Information:
@@ -36,10 +50,12 @@ Additional Information:
 
 
 Scripts:
+- <a href="https://en.wikipedia.org/wiki/ISO_15924">ISO 15924 Cyrl</a> Cyrillic
+- <a href="https://en.wikipedia.org/wiki/ISO_15924">ISO 15924 Latn</a> Latin
 - 
 
 Thank you to these people who have helped create this document:
-- 
+- [Fitik](https://github.com/FitikWasTaken)
 - 
 
 ## Instructions

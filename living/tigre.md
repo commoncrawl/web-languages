@@ -23,7 +23,7 @@ Political Parties:
 - 
 
 Other:
-- 
+- https://linktr.ee/tigrelanguage
 - https://tig.wikipedia.org/
 - https://incubator.wikimedia.org/wiki/Wt/tig/አግዳ_ገጽ
 - https://huggingface.co/datasets/BeitTigreAI/tigre-cpt-corpus/blob/main/tigre_cpt_train_unique.txt

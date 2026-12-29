@@ -1,7 +1,10 @@
 # Web Language: Tigre
 
 Additional names:
-- 
+- ትግሬ
+- ትግረ
+- ትግራይ
+- ىرقت.
 
 News:
 - 
@@ -27,16 +30,19 @@ Other:
 - 
 
 Informative links (in English):
-- 
+- https://github.com/beshir-a-Ibrahim/tigmorph
+- https://github.com/beshir-a-Ibrahim/apertium-tig
+- https://github.com/beshir-a-Ibrahim/apertium-eng-tig
 - 
 
 Additional Information:
 - ISO-639-3 code: tig
 - https://en.wikipedia.org/wiki/ISO_639:tig
 
-
 Scripts:
-- 
+- <a href="https://en.wikipedia.org/wiki/ISO_15924">ISO 15924 Ethi</a> Ge‘ez
+- <a href="https://en.wikipedia.org/wiki/ISO_15924">ISO 15924 Arab</a> Arabic
+
 
 Thank you to these people who have helped create this document:
 - 

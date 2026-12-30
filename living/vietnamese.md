@@ -133,6 +133,7 @@ Health:
 - https://phongkhamdinhduong.vn/ (Nutrition Clinic)
 - https://hoanmy.com/ (Hoan My Hospital System)
 - https://vinmec.com/ (Vinmec Healthcare System)
+- https://healthvietnam.com/ (Clinical Calculators & Medical Directory)
 
 
 Entertainment:

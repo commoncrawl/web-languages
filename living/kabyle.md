@@ -85,12 +85,12 @@ Thank you to these people who have helped create this document:
 ## Instructions
 
 There are 2 ways to add to this document. If you aren't very familiar
-with 【entity-Github¦canonical_name=Github】, you can copy the entire document into an email, fill it
+with Github, you can copy the entire document into an email, fill it
 out, and send it to web-languages ZAT commoncrawl ZOT org. We'll do the rest.
 
-If you are familiar with 【entity-Github¦canonical_name=Github】, and are logged in, click on the pen
+If you are familiar with Github, and are logged in, click on the pen
 icon in the upper right corner to start editing the document.
-【entity-Github¦canonical_name=Github】 will request that you fork the repo. Do that, edit the
+Github will request that you fork the repo. Do that, edit the
 document, and finally create a pull request.
 
 To see a partially completed example, look at the

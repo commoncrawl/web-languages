@@ -23,6 +23,8 @@ Culture / History:
 Government:
 
 - https://www.hcamazighite.dz/ta
+- https://crlca.dz/ (Centre de Recherche en Langue et Culture Amazighes, Béjaïa)
+- https://revue.crlca.dz (Ussnan, scientific journal of the CRLCA)
 - 
 
 Political Parties:
@@ -33,6 +35,7 @@ Political Parties:
 Other:
 
 - https://kab.wikipedia.org
+- https://incubator.wikimedia.org/wiki/Wt/kab/Asebter_agejdan (Kabyle Wiktionary incubator)
 - https://www.mozilla.org/kab
 - https://www.amyag.com (Reference for verb conjugation)
 - http://www.akufi.org/kab (Mostly about Kabyle keyboard layout)
@@ -43,6 +46,15 @@ Other:
 - https://taseklataqbaylit.blogspot.com (blog about books)
 - https://aghucaf.wordpress.com (blog about culture and language)
 - https://www.jw.org/kab/
+- https://dspace.ummto.dz/handle/ummto/86 (Université Mouloud Mammeri de Tizi Ouzou, Département de Langue et Culture Amazighes, Magistère theses)
+- https://dspace.ummto.dz/handle/ummto/1905 (Université Mouloud Mammeri de Tizi Ouzou, Département de Langue et Culture Amazighes, Master theses)
+- https://dspace.ummto.dz/handle/ummto/91 (Université Mouloud Mammeri de Tizi Ouzou, Département de Langue et Culture Amazighes, Doctorat theses)
+- https://www.univ-bejaia.dz/xmlui/handle/123456789/337 (Université Abderrahmane Mira de Béjaïa, Département de Langue et Culture Amazighes)
+- https://www.univ-bejaia.dz/xmlui/handle/123456789/339 (Université Abderrahmane Mira de Béjaïa, Département de Langue et Culture Amazighes, Master theses)
+- https://www.univ-bejaia.dz/xmlui/handle/123456789/340 (Université Abderrahmane Mira de Béjaïa, Département de Langue et Culture Amazighes, Magistère theses)
+- https://www.univ-bejaia.dz/xmlui/handle/123456789/338 (Université Abderrahmane Mira de Béjaïa, Département de Langue et Culture Amazighes, Doctorat theses)
+- https://dspace.univ-bouira.dz/handle/123456789/73 (Université Akli Mohand Oulhadj de Bouira, Département de Langue et Culture Amazighes, Licence theses)
+- https://dspace.univ-bouira.dz/handle/123456789/74 (Université Akli Mohand Oulhadj de Bouira, Département de Langue et Culture Amazighes, Master theses)
 
 Informative links (in English):
 
@@ -73,12 +85,12 @@ Thank you to these people who have helped create this document:
 ## Instructions
 
 There are 2 ways to add to this document. If you aren't very familiar
-with Github, you can copy the entire document into an email, fill it
+with 【entity-Github¦canonical_name=Github】, you can copy the entire document into an email, fill it
 out, and send it to web-languages ZAT commoncrawl ZOT org. We'll do the rest.
 
-If you are familiar with Github, and are logged in, click on the pen
+If you are familiar with 【entity-Github¦canonical_name=Github】, and are logged in, click on the pen
 icon in the upper right corner to start editing the document.
-Github will request that you fork the repo. Do that, edit the
+【entity-Github¦canonical_name=Github】 will request that you fork the repo. Do that, edit the
 document, and finally create a pull request.
 
 To see a partially completed example, look at the
